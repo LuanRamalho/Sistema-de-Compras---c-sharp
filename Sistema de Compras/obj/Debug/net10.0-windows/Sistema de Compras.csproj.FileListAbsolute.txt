@@ -1,0 +1,14 @@
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Sistema de Compras\obj\Debug\net10.0-windows\Sistema de Compras.GeneratedMSBuildEditorConfig.editorconfig
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Sistema de Compras\obj\Debug\net10.0-windows\Sistema de Compras.AssemblyInfoInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Sistema de Compras\obj\Debug\net10.0-windows\Sistema de Compras.AssemblyInfo.cs
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Sistema de Compras\obj\Debug\net10.0-windows\Sistema de Compras.csproj.CoreCompileInputs.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Sistema de Compras\bin\Debug\net10.0-windows\Sistema de Compras.exe
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Sistema de Compras\bin\Debug\net10.0-windows\Sistema de Compras.deps.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Sistema de Compras\bin\Debug\net10.0-windows\Sistema de Compras.runtimeconfig.json
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Sistema de Compras\bin\Debug\net10.0-windows\Sistema de Compras.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Sistema de Compras\bin\Debug\net10.0-windows\Sistema de Compras.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Sistema de Compras\obj\Debug\net10.0-windows\Sistema de Compras.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Sistema de Compras\obj\Debug\net10.0-windows\refint\Sistema de Compras.dll
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Sistema de Compras\obj\Debug\net10.0-windows\Sistema de Compras.pdb
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Sistema de Compras\obj\Debug\net10.0-windows\Sistema de Compras.genruntimeconfig.cache
+E:\Meus Documentos\Programas Desenvolvidos\C# - Prgramas Desenvolvidos\Sistema de Compras\obj\Debug\net10.0-windows\ref\Sistema de Compras.dll
